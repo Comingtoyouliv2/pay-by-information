@@ -1,0 +1,8 @@
+{
+  "manifest_version": 3,
+  "name": "Agent Wallet — PBI Demo",
+  "version": "0.1.0",
+  "description": "정보 수익과 에이전트 지출을 관리하는 가상 지갑 디자인 데모입니다. 실제 송금은 지원하지 않습니다.",
+  "icons": {"16":"icon16.png","48":"icon48.png","128":"icon128.png"},
+  "action": {"default_title": "Agent Wallet", "default_popup": "index.html"}
+}
